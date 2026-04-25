@@ -1,0 +1,16 @@
+[
+  {
+    "developer_id": "D1",
+    "developer_name": "Wissale",
+    "team_name": "Frontend",
+    "manager_name": "Ali",
+    "level": "Junior"
+  },
+  {
+    "developer_id": "D2",
+    "developer_name": "Salma",
+    "team_name": "Backend",
+    "manager_name": "Ali",
+    "level": "Mid"
+  }
+]
